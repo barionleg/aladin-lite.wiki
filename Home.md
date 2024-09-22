@@ -20,3 +20,8 @@ guess vi! appropodet vi ska ha ⛮ reservsolen dabei [artificial]
 with equatorial d'greed ['tell me how to read' :)]
 
 ![image](https://github.com/barionleg/GalaxyViewer/assets/102619282/ee4b3d32-281a-472d-a250-7ba263d9909e)
+
+https://aladin.cds.unistra.fr/hips/rhombicuboctahedron/
+
+![image](https://github.com/user-attachments/assets/6a644e44-20be-4a93-951b-dd2bcd5dc864)
+
