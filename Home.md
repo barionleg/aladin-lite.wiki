@@ -1,5 +1,10 @@
-[Welcome to the aladin-lite wiki!
+[Welcome to the aladin-lite wiki on gh-pages branch!
 ](https://github.com/barionleg/aladin-lite/wiki/)
+
+https://barionleg.github.io/aladin-lite/
+
+![image](https://github.com/user-attachments/assets/5091b640-bfd7-4db9-87c1-94d61ab1f715)
+
 
 J2000 Är bra med aladin map 🥋 kartan, typ aladin för 💻 pc, eller Aladin lite a 📙 live libre, livre: https://barionleg.github.io/aladin-lite/
 
