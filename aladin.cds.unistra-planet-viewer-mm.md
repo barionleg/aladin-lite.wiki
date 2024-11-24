@@ -1,5 +1,9 @@
 https://github.com/barionleg/aladin-lite/wiki/
 
+https://aladin.cds.unistra.fr/AladinLite/planets-explorer/
+
+![image](https://github.com/user-attachments/assets/ba07b869-6fe0-4528-a72b-75f98687592d)
+
 
 https://aladin.cds.unistra.fr/hips/rhombicuboctahedron/
 
