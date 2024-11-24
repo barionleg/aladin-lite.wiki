@@ -25,5 +25,10 @@ References (41 between 1850 and 2024) (Total 41)
 
 parents: https://simbad.cds.unistra.fr/Pages/data_hierarchy.htx
 
+https://aladin.cds.unistra.fr/AladinLite/doc/API/examples/show-proper-motions/
+
+![image](https://github.com/user-attachments/assets/e6723cf0-682d-4428-84c2-dd4fec2b35ae)
+
+
 [References (41 between 1850 and 2024) (Total 41)
 ](https://simbad.u-strasbg.fr/simbad/sim-id?bibyear1=1850&bibyear2=%24currentYear&submit=Display&Ident=%4011746795&Name=Ross++128b&bibdisplay=refsum&bibyear1=1850&bibyear2=%24currentYear#lab_bib)
