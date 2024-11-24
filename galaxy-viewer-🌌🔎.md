@@ -19,3 +19,12 @@ https://barionleg.github.io/GalaxyViewer/
 
 ![image](https://github.com/barionleg/GalaxyViewer/assets/102619282/fda5032a-ffaf-489b-a237-1ebc6c9d87eb)
 
+
+https://barionleg.github.io/GalaxyViewer/solcalc_664aff3bb0f17.pdf
+
+Sunrise Table for 2024
+
+https://barionleg.github.io/GalaxyViewer/pri.html
+
+![image](https://github.com/user-attachments/assets/4245da34-c728-406f-8328-451d34a34573)
+
