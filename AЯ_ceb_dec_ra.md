@@ -26,8 +26,20 @@ Coordinates Position (RA): 17 24 45.29 Position (Dec): -34° 12' 3.06" Field of 
 
 source: HABel = leBAH  (faders yttre ståhon) 
 
+<img width="240" height="140" alt="image" src="https://github.com/user-attachments/assets/f6eb6743-1511-46e3-8a37-50d4261f65e2" />
+
+
 [<img width="700" height="1127" alt="image" src="https://github.com/user-attachments/assets/eb59a7e8-dd5e-476f-b16a-4b8940929be2" />
 ](https://esahubble.org/images/heic0619a/)
+
+Coordinates Position (RA): 5 42 6.26 Position (Dec): 9° 5' 11.13" Field of view: 0.85 x 0.86 arcminutes Orientation: North is 103.8° left of vertical
+
+source: HABel = leBAH  (faders yttre ståhon) 
+
+<img width="240" height="140" alt="image" src="https://github.com/user-attachments/assets/67a666b5-b932-4143-bae6-cba47da0d9fa" />
+
+[<img width="700" height="713" alt="image" src="https://github.com/user-attachments/assets/2a1afcce-34c7-4fc9-8d50-4c628da2ba19" />
+](https://esahubble.org/images/potw1932a/)
 
 шики вивЛио АТК
 
