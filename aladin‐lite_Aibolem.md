@@ -1,4 +1,4 @@
-[Welcome to the aladin-lite wiki!](https://github.com/aibolem/aladin-lite/wiki/Home/)
+[Welcome to the aladin-lite_Aibolem wiki!](https://github.com/aibolem/aladin-lite/wiki/Home/)
 
 Aladin group Aibolem 🎯 🅱ÅR|ㅁჼ 
 
@@ -6,6 +6,11 @@ Aladin group Aibolem 🎯 🅱ÅR|ㅁჼ
 
 ЯRune's presented sience 1932 by my grand parants both 😷 💊 Medi©'ჼ 
 
+
+<img width="150" height="52" alt="image" src="https://github.com/user-attachments/assets/2fa979b8-c960-4403-9a9b-7311a2a7de27" />
+
+
+⛢ uR 🌿 orts Å ($₽€©тrunჼ'"'"')
 
 https://aladin.cds.unistra.fr/AladinLite/
 
