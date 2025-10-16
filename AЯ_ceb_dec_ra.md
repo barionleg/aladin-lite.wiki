@@ -1,4 +1,6 @@
-DEC_RA 
+[DEC_RA ](https://github.com/barionleg/aladin-lite/wiki/A%D0%AF_ceb_dec_ra)
+
+RA (right ascension) and Dec (declination) are the coordinates on the sky that correspond to longitude and latitude on Earth. RA measures east and west on the celestial sphere and is like longitude on the Earth. Dec measures north and south on the celestial sphere and is like latitude on the Earth.
 
 Tüv barionlegitimaхунი
 
@@ -19,6 +21,13 @@ RA იზომება დროის საათებში, წუთე�
 <img width="600" height="393" alt="image" src="https://github.com/user-attachments/assets/4ff7f207-a01e-4076-8ac6-42998ff05ed4" />
 
 ვარსკვლავის დახრილობის გამოყენებით შეგიძლიათ გაარკვიოთ, რამდენად მაღლა აიწევს ის ცაზე. ვარსკვლავ „ვეგას“ დახრილობა +39 გრადუსია, ამიტომ ის დედამიწის თავზე გადის ჩრდილოეთ განედზე 39 გრადუსზე (დაახლოებით დენვერის განედი). ჩრდილოეთ განედის 47 გრადუსზე (დაახლოებით სიეტლის ან ვანკუვერის განედი), „ვეგა“ ვერასდროს მიაღწევს 90 გრადუს სიმაღლეს, არამედ პიკს ზენიტიდან სამხრეთით რვა (47-39) გრადუსზე მიაღწევს.
+
+Coordinates Position (RA): 17 24 45.29 Position (Dec): -34° 12' 3.06" Field of view: 2.62 x 4.22 arcminutes Orientation: North is 171.7° left of vertical
+
+source: HABel = leBAH  (faders yttre ståhon) 
+
+[<img width="700" height="1127" alt="image" src="https://github.com/user-attachments/assets/eb59a7e8-dd5e-476f-b16a-4b8940929be2" />
+](https://esahubble.org/images/heic0619a/)
 
 шики вивЛио АТК
 
