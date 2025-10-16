@@ -1,5 +1,8 @@
-[Welcome to the aladin-lite wiki on gh-pages branch!
-](https://github.com/barionleg/aladin-lite/wiki/)
+[Welcome to the aladin-lite wiki on gh-pages branch!](https://github.com/barionleg/aladin-lite/wiki/)
+
+Aladin group Aibolem 🎯 🅱ÅR|ㅁჼ 
+
+ㅎ맴 
 
 https://barionleg.github.io/aladin-lite/
 
