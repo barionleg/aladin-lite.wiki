@@ -1,6 +1,9 @@
 [Welcome to the aladin-lite wiki on gh-pages branch!](https://github.com/barionleg/aladin-lite/wiki/)
 
-http://aladin.cds.unistra.fr/AladinLite/
+http://aladin.cds.unistra.fr/AladinLite/    
+
+<img width="315" height="175" alt="image" src="https://github.com/user-attachments/assets/b515ffa2-cd56-4846-adb0-0f0ab9e2bce8" />
+
 
 [aladin.cds.unistra.fr/AladinLite/](https://web.archive.org/web/20220305082137/https://aladin.cds.unistra.fr/AladinLite/)
 
