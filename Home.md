@@ -8,6 +8,8 @@ http://aladin.cds.unistra.fr/AladinLite/
 
 <img width="315" height="175" alt="image" src="https://github.com/user-attachments/assets/b515ffa2-cd56-4846-adb0-0f0ab9e2bce8" />
 
+[nph-sesame.json](https://web.archive.org/web/*/http://cds.u-strasbg.fr/cgi-bin/nph-sesame.jsonp*)
+
 
 [aladin.cds.unistra.fr/AladinLite/](https://web.archive.org/web/20220305082137/https://aladin.cds.unistra.fr/AladinLite/)
 
