@@ -1,5 +1,9 @@
 [Welcome to the aladin-lite wiki on gh-pages branch!](https://github.com/barionleg/aladin-lite/wiki/)
 
+[VizieR ](http://cds.unistra.fr/?fbclid=IwY2xjawVfziBleHRuA2FlbQIxMABwZG9mAWJyaWQRMFR5aklyMlU4WjhjRjdFaGZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf13XZGWzQ2HZRXSsrzwUdXtKwt6IzdxMBcN6M-s5M43GQq6x9vkWC_0SziJM_aem_0rvYiEe0MQtE5uI76CczFw#aladin)
+
+[Vizier harvard](https://vizier.cfa.harvard.edu/)
+
 http://aladin.cds.unistra.fr/AladinLite/    
 
 <img width="315" height="175" alt="image" src="https://github.com/user-attachments/assets/b515ffa2-cd56-4846-adb0-0f0ab9e2bce8" />
